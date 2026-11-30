@@ -2,9 +2,7 @@ import sbt.Keys.scalacOptions
 
 lazy val scala2_13 = "2.13.18"
 
-lazy val scala3_3 = "3.3.7"
-
-lazy val scala3_8 = "3.8.3"
+lazy val scala3_9 = "3.9.0"
 
 lazy val commonSettings =
   Seq(
@@ -26,8 +24,8 @@ lazy val commonSettings =
      * [[https://repo1.maven.org/maven2/org/scala-lang/scalap/]]
      * [[https://repo1.maven.org/maven2/org/scala-lang/scala3-compiler_3/]]
      */
-    crossScalaVersions := Seq(scala2_13, scala3_3, scala3_8),
-    scalaVersion := scala3_3,
+    crossScalaVersions := Seq(scala2_13, scala3_9),
+    scalaVersion := scala3_9,
     /**
      * ScalaTest
      * [[http://www.scalatest.org]]
